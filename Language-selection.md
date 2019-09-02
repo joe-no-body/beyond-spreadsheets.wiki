@@ -16,3 +16,4 @@ Some initial considerations:
 - Python - not very functional, not great at DSLs, but it's really well known and documented
 - JavaScript - starting with a web POC makes JS tempting as an easy way out but undesirable in every other way
 - Kotlin - has a lot of functional constructs, very strongly typed, DSL support, KotlinJS is a thing (but immature)
+- Elixir - highly functional, great concurrency and streaming primitives, built-in macro(/DSL) support, but new and occasionally weird
