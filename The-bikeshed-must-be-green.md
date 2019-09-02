@@ -3,6 +3,8 @@ Naming
 
 ### Tool name
 
+Ideally ends up being the name of the project entity or very close.
+
 * spreadstack
 * ~hypersheet~ (taken)
 * hyperspread
